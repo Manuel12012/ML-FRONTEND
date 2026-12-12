@@ -38,7 +38,7 @@ function Dashboard() {
         setLoading(true);
 
         const response = await fetch(
-          "http://127.0.0.1:8000/evaluations/"
+          "https://ml-backend-m9od.onrender.com/evaluations"
         );
 
         if (!response.ok) {
