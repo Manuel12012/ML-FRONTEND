@@ -1,7 +1,7 @@
 
 import { Outlet } from "react-router-dom";
 
-import SideBar from "./SideBar";
+import SideBar from "./Sidebar.jsx";
 import Header from "./Header";
 
 function Layout() {
